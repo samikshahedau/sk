@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glam Beauty - Makeup Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+  <h1>Glam Beauty</h1>
+  <div class="search-box">
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search products..."
+      onkeyup="searchProduct()"
+    >
+  </div>
+</header>
+
+
+
+  
+  <section class="hero">
+    <h2>Glow With Glam</h2>
+    <p>Discover the best makeup products for every skin tone</p>
+  </section>
+  
+
+  
+  <section class="products">
+    <div class="card" onclick="showDetails('Matte Lipstick', 'Beautiful matte finish lipstick available in 10 shades.', 15, 'https://via.placeholder.com/400x300.png?text=Lipstick')">
+      <img src="https://th.bing.com/th/id/OIP.QEe-sImCIkz1URG0GbhiFQHaHa?w=177&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Lipstick">
+      <h3>Matte Lipstick</h3>
+      <p>$150</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Liquid Foundation', 'Long-lasting liquid foundation for all skin types.', 25, 'https://via.placeholder.com/400x300.png?text=Foundation')">
+      <img src="https://th.bing.com/th/id/OIP.j6vfuvVUIam1XL926CKrRAHaHa?w=201&h=202&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Foundation">
+      <h3>Liquid Foundation</h3>
+      <p>$250</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Eyeshadow Palette', '12-color vibrant eyeshadow palette.', 30, 'https://via.placeholder.com/400x300.png?text=Eyeshadow')">
+      <img src="https://th.bing.com/th/id/OIP.QZmT0jhRPLodw-39LAxA4gHaHa?w=156&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7" alt="Eyeshadow">
+      <h3>Eyeshadow Palette</h3>
+      <p>$300</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Blush Kit', 'Soft blush kit for natural glow.', 18, 'https://via.placeholder.com/400x300.png?text=Blush')">
+      <img src="https://th.bing.com/th/id/OIP.TytzFXQqZuQ1hEw7clvrOwHaHa?w=227&h=220&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Blush">
+      <h3>Blush Kit</h3>
+      <p>$18</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Mascara', 'Waterproof mascara for bold lashes.', 12, 'https://via.placeholder.com/400x300.png?text=Mascara')">
+      <img src="https://th.bing.com/th/id/OIP.FfftEj4UeACKLONZIwaScQHaHa?w=176&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Mascara">
+      <h3>Mascara</h3>
+      <p>$12</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://th.bing.com/th/id/OIP.eo-dB_laLBLlwoPAJpCOsAHaHa?w=190&h=191&c=7&r=0&o=5&dpr=1.5&pid=1.7" alt="Highlighter">
+      <h3>Highlighter</h3>
+      <p>$90</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+   <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=https://m.media-amazon.com/images/I/51zj1a6d2GL._AC_UL800_QL65_.jpg alt="Highlighter">
+      <h3>Compact power</h3>
+      <p>$200</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.JLmOzPMFyAZ-cRgaTfBIIgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3 "alt="Highlighter">
+      <h3>Loose power</h3>
+      <p>$210</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://m.media-amazon.com/images/I/71-uQPZ7rUL._SL1500_.jpg"alt="Highlighter">
+      <h3>BB Cream</h3>
+      <p>$220</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://tse1.explicit.bing.net/th/id/OIP.EFQBuJ_jxoLxJFNNA1WrWQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Highlighter">
+      <h3>CC Cream</h3>
+      <p>$230</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://www.bigbasket.com/media/uploads/p/xl/40303419_1-lakme-absolute-glow-primer.jpg" alt="Highlighter">
+      <h3>Preimer</h3>
+      <p>$240</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://images-static.nykaa.com/media/catalog/product/d/0/d07adf529204_H-8901030867583.jpg"alt="Highlighter">
+      <h3>Setting Spray</h3>
+      <p>$204</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://m.media-amazon.com/images/I/41mwtYpj2bL._SL1000_.jpg"alt="Highlighter">
+      <h3>Concealer</h3>
+      <p>$120</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://m.media-amazon.com/images/I/414yrBglPOL._SL1000_.jpg"alt="Highlighter">
+      <h3>Color Corrector</h3>
+      <p>$220</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://www.heartbowsmakeup.com/wp-content/uploads/2016/11/Lakme-Absolute-Sun-Kissed-Bronzer-Review-Swatches-Price.jpg"alt="Highlighter">
+      <h3>Bronzer</h3>
+      <p>$320</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=" https://media.landmarkshops.in/cdn-cgi/image/h=1125,w=1125,q=85,fit=cover/lifestyle/1000013845220-1000013845219_01-2100.jpg"alt="Highlighter">
+      <h3>Contour Stick</h3>
+      <p>$720</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=" https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/original/1138700/cWrmpgta7u-1138700_1.jpg"alt="Highlighter">
+      <h3>Face Palette</h3>
+      <p>$620</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://down-id.img.susercontent.com/file/311bb5068e735fd41ac7c47fd1a378c6"alt="Highlighter">
+      <h3>Eyeliner Pen</h3>
+      <p>$720</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+               "https://cdn.grofers.com/app/assets/products/sliding_images/jpeg/a715dcbe-a4a7-4a7b-8fec-4b9f7806a33e.jpg?ts=1706785934"alt="Highlighter">
+      <h3>Gel eyeliner </h3>
+      <p>$920</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+      https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/original/Tira_Combos/Lakme/TIRA006798/1080053_combo_2/1080053_combo_2_1.jpg alt="Highlighter">
+      <h3>Kajal</h3>
+      <p>$620</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+      " https://images-static.nykaa.com/media/catalog/product/2/1/21759_h-8901030176326.jpg"alt="Highlighter">
+      <h3>Brow Pencil</h3>
+      <p>$320</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+      "https://www.bbassets.com/media/uploads/p/l/40321231_1-lakme-eyeconic-brow-boss-mascara.jpg" alt="Highlighter">
+      <h3>Brow Gel</h3>
+      <p>$270</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="
+       https://tse2.mm.bing.net/th/id/OIP.CZRSGY9PS6xPExA8aLRlVwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"alt="Highlighter">
+      <h3>Lash Glue</h3>
+      <p>$420</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+      "https://images-na.ssl-images-amazon.com/images/I/71CWvSvuEsL._SL1500_.jpg"alt="Highlighter">
+      <h3>False Eyelashes</h3>
+      <p>$230</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=
+      "https://tse3.mm.bing.net/th/id/OIP.bT3ghQs23O0p2Mz6Y2n5DwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Highlighter">
+      <h3>Lip Liner</h3>
+      <p>$206</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1595445534-s2156578-main-zoom.jpg" alt="Highlighter">
+      <h3>Lip Gloss</h3>
+      <p>$206</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=" https://tse3.mm.bing.net/th/id/OIP.nGC-oBN9haiWVeu2yy_JZwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"alt="Highlighter">
+      <h3>Lip Tint</h3>
+      <p>$208</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.GtQPpMi3uosSYGtcUCUqGwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Highlighter">
+      <h3>Lip Balm</h3>
+      <p>$203</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://media6.ppl-media.com/tr:h-235,w-235,c-at_max,dpr-2/static/img/product/363409/swiss-beauty-makeup-fixer-white-50-ml-31-57_1_display_1717686383_5d4289a5.jpg"alt="Highlighter">
+      <h3>Makeup Fixer</h3>
+      <p>$120</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://tse3.mm.bing.net/th/id/OIP.vi54z0BWJWdEBl0SdM_k5QHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"alt="Highlighter">
+      <h3>Makeup Remover</h3>
+      <p>$320</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src="https://static.meds.cvpharmacy.in/wp-content/uploads/2024/02/61578-1.jpg "alt="Highlighter">
+      <h3>Cleansing Balm</h3>
+      <p>$520</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src= "https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/25013072/2023/9/19/725aa932-62e1-4110-98ba-0eddcae698571695099425365FoundationLakmeWomenFoundationLakmeWomenFoundationLakmeWomen1.jpg"alt="Highlighter">
+      <h3>Micellar water</h3>
+      <p>$620</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  <div class="card" onclick="showDetails('Highlighter', 'Shiny highlighter for perfect glow.', 20, 'https://via.placeholder.com/400x300.png?text=Highlighter')">
+      <img src=" https://m.media-amazon.com/images/I/713stoF0K6L._SL1500_.jpg"alt="Highlighter">
+      <h3>Eyelash Curler</h3>
+      <p>$720</p>
+       <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- CART -->
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: $0</p>
+  </section>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modal-image" src="" alt="">
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <p id="modal-price"></p>
+      <button id="modal-btn" class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Glam Beauty. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
